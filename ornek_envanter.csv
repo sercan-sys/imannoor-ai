@@ -1,0 +1,19 @@
+Ürün,Kategori,Lokasyon,Stok_Adedi,Depo_Kapasitesi,Birim_Maliyet
+Şal Bej,Şal,İstanbul,150,500,1800
+Şal Kahverengi,Şal,İstanbul,120,500,1800
+Şal Siyah,Şal,İstanbul,180,500,1800
+Eşarp Desenli,Eşarp,İstanbul,90,300,1200
+Eşarp Düz,Eşarp,İstanbul,110,300,1200
+Giyim Tunik,Giyim,İstanbul,45,200,2500
+Şal Bej,Şal,Ankara,80,400,1800
+Şal Kahverengi,Şal,Ankara,60,400,1800
+Şal Siyah,Şal,Ankara,95,400,1800
+Eşarp Desenli,Eşarp,Ankara,70,250,1200
+Eşarp Düz,Eşarp,Ankara,85,250,1200
+Giyim Tunik,Giyim,Ankara,30,150,2500
+Şal Bej,Şal,İzmir,100,350,1800
+Şal Kahverengi,Şal,İzmir,75,350,1800
+Şal Siyah,Şal,İzmir,110,350,1800
+Eşarp Desenli,Eşarp,İzmir,55,200,1200
+Eşarp Düz,Eşarp,İzmir,65,200,1200
+Giyim Tunik,Giyim,İzmir,20,100,2500
